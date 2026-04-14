@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "531616831483",
+    "project_id": "campusai-b3d35",
+    "storage_bucket": "campusai-b3d35.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:531616831483:android:17ee235493d70a99759d5e",
+        "android_client_info": {
+          "package_name": "com.ferdinand.campusai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAK1Oxcn4W4TqrBSvtioFRRIwPbuKlmnXg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
